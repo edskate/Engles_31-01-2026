@@ -1,0 +1,39 @@
+{
+  "windowDays": 365,
+  "generatedAt": "2026-12-01T22:13:43.019Z",
+  "commitsConsidered": 21,
+  "totalCommitsInWindow": 59,
+  "maxJaccard": 0.5,
+  "pairs": [
+    {
+      "a": "Direcao01.html",
+      "b": "Direcao02.html",
+      "cochanges": 2,
+      "aCommits": 4,
+      "bCommits": 2,
+      "jaccard": 0.5,
+      "support": 0.09523809523809523,
+      "linked": false
+    },
+    {
+      "a": "index04.html",
+      "b": "index05.html",
+      "cochanges": 2,
+      "aCommits": 6,
+      "bCommits": 2,
+      "jaccard": 0.3333333333333333,
+      "support": 0.09523809523809523,
+      "linked": false
+    },
+    {
+      "a": "index01.html",
+      "b": "index02.html",
+      "cochanges": 2,
+      "aCommits": 7,
+      "bCommits": 5,
+      "jaccard": 0.2,
+      "support": 0.09523809523809523,
+      "linked": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+    "servers": {
+        "aura": {
+            "command": "node",
+            "args": [
+                "c:\\Users\\EDY\\.vscode\\extensions\\monticma-aura.aura-visualizer-3d-1.6.3\\out\\mcp-server.js"
+            ],
+            "env": {
+                "AURA_DB_PATH": "c:\\Users\\EDY\\Documents\\GitHub\\Engles_31-01-2026\\Engles_31-01-2026\\.aura\\graph.db"
+            }
+        }
+    }
+}
