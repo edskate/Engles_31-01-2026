@@ -1,8 +1,8 @@
 {
   "windowDays": 365,
-  "generatedAt": "2026-12-01T22:13:43.019Z",
-  "commitsConsidered": 21,
-  "totalCommitsInWindow": 59,
+  "generatedAt": "2026-12-04T04:51:18.187Z",
+  "commitsConsidered": 23,
+  "totalCommitsInWindow": 61,
   "maxJaccard": 0.5,
   "pairs": [
     {
@@ -12,7 +12,7 @@
       "aCommits": 4,
       "bCommits": 2,
       "jaccard": 0.5,
-      "support": 0.09523809523809523,
+      "support": 0.08695652173913043,
       "linked": false
     },
     {
@@ -22,7 +22,7 @@
       "aCommits": 6,
       "bCommits": 2,
       "jaccard": 0.3333333333333333,
-      "support": 0.09523809523809523,
+      "support": 0.08695652173913043,
       "linked": false
     },
     {
@@ -32,7 +32,7 @@
       "aCommits": 7,
       "bCommits": 5,
       "jaccard": 0.2,
-      "support": 0.09523809523809523,
+      "support": 0.08695652173913043,
       "linked": false
     }
   ]
